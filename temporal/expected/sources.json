@@ -1,0 +1,127 @@
+{
+  "sources": {
+    "2021-01-27": {
+      "monthly_sha256": "4dafe8afea8a3bcd8adc596081e577e9aa7dd1db5618888ecc664f0e3cce9f78",
+      "ProviderInfo": {
+        "file": "NH_ProviderInfo_Jan2021.csv",
+        "sha256": "031e4f7c4e6e282d64ee94e1e4018b472000dbb8203fa44976c93331307642aa",
+        "rows": 15340,
+        "processed": "2021-01-01"
+      },
+      "QualityMsr_MDS": {
+        "file": "NH_QualityMsr_MDS_Jan2021.csv",
+        "sha256": "16116d0b61cd0bf924c57b35e8f2af01bf4dac5be3d8317fa6a0105f1ca239a8",
+        "rows": 276120,
+        "processed": "2021-01-01"
+      },
+      "ADL_period": [
+        "2019Q3-2020Q2"
+      ],
+      "dot_missing": {
+        "Reported Total Nurse Staffing Hours per Resident per Day": 0,
+        "adl": 0,
+        "Rating Cycle 1 Total Number of Health Deficiencies": 133,
+        "Total Amount of Fines in Dollars": 0
+      },
+      "Penalties": {
+        "file": "NH_Penalties_Jan2021.csv",
+        "sha256": "01c578e49fe5c8b65a912c1ea202e7a0881b32888bf38abfb63bff487ee00e56",
+        "rows": 7835,
+        "processed": "2021-01-01"
+      },
+      "Fine": {
+        "start": "2018-01-04",
+        "end": "2020-10-20",
+        "records": 6378,
+        "matched": 6378,
+        "ccns": 4447,
+        "repeat_keys": 0,
+        "first": "2018-01-04",
+        "last": "2020-10-20"
+      }
+    },
+    "2022-04-27": {
+      "monthly_sha256": "c26ae16f638da41c3a7a8e14de0147ca9aab9ff0fcccf7a8526c69351307776c",
+      "Penalties": {
+        "file": "nursing_homes_including_rehab_services_04_2022/NH_Penalties_Apr2022.csv",
+        "sha256": "745996ff3cc3bec97bb72d9c14012f83c4287e7073114720e5f302a629f6c576",
+        "rows": 29723,
+        "processed": "2022-04-01"
+      },
+      "Fine": {
+        "start": "2019-04-04",
+        "end": "2022-01-03",
+        "window_start": "2021-01-28",
+        "window_end": "2021-10-24",
+        "days": 270,
+        "records": 12222,
+        "matched": 12082,
+        "ccns": 6243,
+        "repeat_keys": 0,
+        "first": "2021-01-28",
+        "last": "2021-10-24",
+        "by_30days": [
+          962,
+          950,
+          1222,
+          1141,
+          1584,
+          2552,
+          1600,
+          1502,
+          569
+        ]
+      }
+    },
+    "2022-05-27": {
+      "monthly_sha256": "b8bf72eae4aa8812b0c30b3ef53baae8b5541f5b7f84fc44a7012b69d97502b4",
+      "ProviderInfo": {
+        "file": "nursing_homes_including_rehab_services_05_2022/NH_ProviderInfo_May2022.csv",
+        "sha256": "ce0bd7f4a7c0ce5564227451bb5453126dab1d9dc3e11019fb9472d3fb7abd52",
+        "rows": 15197,
+        "processed": "2022-05-01"
+      },
+      "QualityMsr_MDS": {
+        "file": "nursing_homes_including_rehab_services_05_2022/NH_QualityMsr_MDS_May2022.csv",
+        "sha256": "4b6c040b0d33e9723be6a82cd2008fdb4702d90d11c5fb0a5e3c4d215cd8edd4",
+        "rows": 273546,
+        "processed": "2022-05-01"
+      },
+      "ADL_period": [
+        "2021Q1-2021Q4"
+      ],
+      "dot_missing": {
+        "Reported Total Nurse Staffing Hours per Resident per Day": 0,
+        "adl": 0,
+        "Rating Cycle 1 Total Number of Health Deficiencies": 127,
+        "Total Amount of Fines in Dollars": 0
+      }
+    }
+  },
+  "CCNs_overlap": 15103,
+  "parameters": {
+    "learning_rate": 0.025,
+    "num_leaves": 15,
+    "max_depth": 5,
+    "min_child_samples": 30,
+    "subsample": 0.85,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0,
+    "reg_lambda": 1,
+    "metric": "None",
+    "random_state": 42,
+    "n_jobs": 1,
+    "verbose": -1
+  },
+  "seed": 42,
+  "versions": {
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "lightgbm": "4.6.0",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1"
+  }
+}

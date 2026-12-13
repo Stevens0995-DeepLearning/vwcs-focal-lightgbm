@@ -1,17 +1,24 @@
 cff-version: 1.2.0
 type: software
-message: "If you use these materials, cite the archived version used in your analysis."
+message: "Cite the Zenodo version used for your analysis. Version 1.1.0 extends, but does not replace, the 1.0.1 research record."
 title: "VWCS-Focal-LightGBM: reproducibility materials"
-version: "1.0.1"
+version: "1.1.0"
 authors:
   - family-names: "Li"
     given-names: "Hua"
   - family-names: "Xu"
     given-names: "Jian"
-abstract: "Archived predictions, metric replay and a separate shared-noise analysis for a CMS-derived benchmark of severe regulatory penalties in long-term care facilities."
-keywords:
-  - "cost-sensitive learning"
-  - "focal loss"
-  - "long-term care"
-  - "reproducibility"
+repository-code: "https://github.com/Stevens0995-DeepLearning/vwcs-focal-lightgbm"
 license: MIT
+abstract: >-
+  Reproducibility materials for prioritizing inspections in social welfare
+  institutions. Includes a 931-round focal benchmark reconstruction, controlled
+  comparisons of facility weights, nonoverlapping 270-day CMS outcome windows,
+  fixed-budget review lists, and paired comparisons by facility and jurisdiction.
+keywords:
+  - "focal loss"
+  - "cost-sensitive learning"
+  - "regulatory penalties"
+  - "inspection prioritization"
+  - "LightGBM"
+  - "reproducibility"

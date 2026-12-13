@@ -1,0 +1,13 @@
+inputs,split,column,exact,n,max_abs_error
+16,calibration,raw_margin,1470,1470,0.0
+16,test,raw_margin,1470,1470,0.0
+16,calibration,y_prob_raw,1470,1470,0.0
+16,test,y_prob_raw,1470,1470,0.0
+16,calibration,y_prob_calibrated,1470,1470,0.0
+16,test,y_prob_calibrated,1470,1470,0.0
+13,calibration,raw_margin,1470,1470,0.0
+13,test,raw_margin,1470,1470,0.0
+13,calibration,y_prob_raw,1470,1470,0.0
+13,test,y_prob_raw,1470,1470,0.0
+13,calibration,y_prob_calibrated,1470,1470,0.0
+13,test,y_prob_calibrated,1470,1470,0.0

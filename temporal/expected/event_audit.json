@@ -1,0 +1,129 @@
+{
+  "dev_eval_events": {
+    "shared_ccns": 1984,
+    "shared_keys": 0,
+    "shared_facility_dates": 0
+  },
+  "source": {
+    "2023-08-30": {
+      "monthly_sha256": "f5a4e4f51ad295ff5fc74a941380ec5a0631351b6e34f94f1f36d8421a6b276d",
+      "Penalties": {
+        "file": "NH_Penalties_Aug2023.csv",
+        "sha256": "28623b4c94fd2078b1169503dc9824b297888be3a828b4465a46f049ba22e3d0",
+        "rows": 38766,
+        "processed": "2023-08-01"
+      },
+      "Fine": {
+        "start": "2020-08-01",
+        "end": "2023-05-03",
+        "window_start": "2022-05-28",
+        "window_end": "2023-02-21",
+        "days": 270,
+        "records": 6417,
+        "matched": 6324,
+        "ccns": 3689,
+        "repeat_keys": 0,
+        "first": "2022-05-29",
+        "last": "2023-02-21",
+        "by_30days": [
+          545,
+          821,
+          840,
+          521,
+          542,
+          767,
+          763,
+          685,
+          840
+        ]
+      },
+      "ProviderInfo": {
+        "file": "NH_ProviderInfo_Aug2023.csv",
+        "sha256": "0627f11a3a22743f4113557bca4b1f7818698341edb04677d6896a36a3259dc2",
+        "rows": 14993,
+        "processed": "2023-08-01"
+      }
+    },
+    "2023-12-21": {
+      "monthly_sha256": "03d55efceb314de0563041ac7d9cf1b7864c487347289ce8ec852c96cd9b1786",
+      "Penalties": {
+        "file": "NH_Penalties_Nov2023.csv",
+        "sha256": "86c40f7cad14ebbea05d02750e1d201fbd090dcfd2710331e8aeb6290cef5b6f",
+        "rows": 37713,
+        "processed": "2023-11-01"
+      },
+      "Fine": {
+        "start": "2020-11-02",
+        "end": "2023-08-04",
+        "window_start": "2022-05-28",
+        "window_end": "2023-02-21",
+        "days": 270,
+        "records": 6469,
+        "matched": 6376,
+        "ccns": 3816,
+        "repeat_keys": 0,
+        "first": "2022-05-29",
+        "last": "2023-02-21",
+        "by_30days": [
+          537,
+          809,
+          831,
+          534,
+          557,
+          787,
+          783,
+          701,
+          837
+        ]
+      }
+    }
+  },
+  "late_vs_august": {
+    "shared_ccns": 3647,
+    "shared_keys": 5521,
+    "shared_facility_dates": 6085
+  },
+  "benchmark": {
+    "file": "NH_Penalties_May2026.csv",
+    "sha256": "e52709f93e1d627f78fa64e32ea246c0938810fdbbb23c7267a6d6f9c4c4e195",
+    "start": "2023-05-17 00:00:00",
+    "end": "2026-04-17 00:00:00",
+    "n": 14058,
+    "vs_dev": {
+      "shared_ccns": 3108,
+      "shared_keys": 0,
+      "shared_facility_dates": 0
+    },
+    "vs_eval": {
+      "shared_ccns": 2183,
+      "shared_keys": 0,
+      "shared_facility_dates": 0
+    }
+  },
+  "old_snapshot_2024": {
+    "file": "NH_Penalties_May2024.csv",
+    "sha256": "2296ba9c0d0e45a68c528079a7a757f1d634b9ade1b2fd1052324193b545bcc9",
+    "start": "2021-05-02 00:00:00",
+    "end": "2024-02-01 00:00:00",
+    "as_background_only": {
+      "shared_ccns": 3619,
+      "shared_keys": 4824,
+      "shared_facility_dates": 5888
+    }
+  },
+  "old_snapshot_2025": {
+    "file": "NH_Penalties_May2025.csv",
+    "sha256": "4062a127d0d7e0d8dbd12caa225fa40f5ac5f581fd051b1bec03129ef3c856ba",
+    "start": "2022-05-02 00:00:00",
+    "end": "2025-01-31 00:00:00",
+    "as_background_only": {
+      "shared_ccns": 3568,
+      "shared_keys": 4493,
+      "shared_facility_dates": 5748
+    }
+  },
+  "roster_n": 14993,
+  "available": 14941,
+  "not_retained": 256,
+  "late_changed_amounts": 735
+}
